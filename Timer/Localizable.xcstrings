@@ -1,0 +1,565 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · ^[in %lld day](inflect: true)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · ^[in %2$lld day](inflect: true)"
+          }
+        }
+      }
+    },
+    "%@ · Days that matter" : {
+
+    },
+    "%@ · Every year" : {
+
+    },
+    "%@ · The wait is over" : {
+
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ %@ is one day away" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@ is one day away"
+          }
+        }
+      }
+    },
+    "%@ Anniversary" : {
+
+    },
+    "%@ is %lld days away." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ is %2$lld days away."
+          }
+        }
+      }
+    },
+    "%@ is today!" : {
+
+    },
+    "%@ left today" : {
+
+    },
+    "%@ was %lld days ago." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ was %2$lld days ago."
+          }
+        }
+      }
+    },
+    "%lld percent of the way" : {
+
+    },
+    "^[%lld month](inflect: true) · and counting" : {
+
+    },
+    "^[%lld sleep](inflect: true) to go" : {
+
+    },
+    "^[%lld year](inflect: true) · ^[%lld month](inflect: true) · and counting" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "^[%1$lld year](inflect: true) · ^[%2$lld month](inflect: true) · and counting"
+          }
+        }
+      }
+    },
+    "^[%lld year](inflect: true) · and counting" : {
+
+    },
+    "^[in %lld day](inflect: true)" : {
+
+    },
+    "≈ ^[%lld weekend](inflect: true) · ^[%lld full moon](inflect: true) to go" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "≈ ^[%1$lld weekend](inflect: true) · ^[%2$lld full moon](inflect: true) to go"
+          }
+        }
+      }
+    },
+    "≈ ^[%lld weekend](inflect: true) to go" : {
+
+    },
+    "Accent" : {
+
+    },
+    "Add a memory to this year's day" : {
+
+    },
+    "Add an event in Milestone first." : {
+
+    },
+    "Add Event" : {
+
+    },
+    "Add Memory" : {
+
+    },
+    "Add the day you're looking forward to — we'll keep counting for you." : {
+
+    },
+    "Adds a timestamped memory to a day that matters." : {
+
+    },
+    "All share card themes" : {
+
+    },
+    "and counting" : {
+
+    },
+    "Anniversary" : {
+
+    },
+    "Back" : {
+
+    },
+    "Birthday" : {
+
+    },
+    "Black Gold" : {
+
+    },
+    "Black Gold 🔒" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Choose an event from the list." : {
+
+    },
+    "Choose Photo" : {
+
+    },
+    "Close" : {
+
+    },
+    "Count the days since something began — together, sober, coffee-free." : {
+
+    },
+    "Count up ↑" : {
+
+    },
+    "Countdown" : {
+
+    },
+    "Countdown ↓" : {
+
+    },
+    "Counting down to" : {
+
+    },
+    "Counting up" : {
+
+    },
+    "Counting up since" : {
+
+    },
+    "Cover · optional" : {
+
+    },
+    "D" : {
+
+    },
+    "D-Day" : {
+
+    },
+    "Date" : {
+
+    },
+    "Day %@" : {
+
+    },
+    "Day %lld" : {
+
+    },
+    "Days Until" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete “%@”" : {
+
+    },
+    "Delete this event?" : {
+
+    },
+    "Done" : {
+
+    },
+    "Dusk" : {
+
+    },
+    "e.g. Kyoto Wedding" : {
+
+    },
+    "e.g. Kyoto, JP" : {
+
+    },
+    "Edit" : {
+
+    },
+    "Edit Event" : {
+
+    },
+    "Event" : {
+
+    },
+    "Event not found" : {
+
+    },
+    "Every day counts." : {
+
+    },
+    "Every year · anniversary" : {
+
+    },
+    "Follow live on Lock Screen" : {
+
+    },
+    "Free plan · %lld of %lld events used" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Free plan · %1$lld of %2$lld events used"
+          }
+        }
+      }
+    },
+    "Free: %lld" : {
+
+    },
+    "Gold milestone widgets & StandBy style" : {
+
+    },
+    "Happy milestone!" : {
+
+    },
+    "Hours" : {
+
+    },
+    "How Many Days Until" : {
+
+    },
+    "iCloud sync across your devices" : {
+
+    },
+    "Icon" : {
+
+    },
+    "In 100 days" : {
+
+    },
+    "Included" : {
+
+    },
+    "It's been %lld days since %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "It's been %1$lld days since %2$@."
+          }
+        }
+      }
+    },
+    "It's the day. Enjoy every second." : {
+
+    },
+    "Its memories will be deleted too." : {
+
+    },
+    "Keep counting from %@ — every day since becomes part of the story." : {
+
+    },
+    "Keep every day that matters" : {
+
+    },
+    "Later" : {
+
+    },
+    "Live on Lock Screen · Stop" : {
+
+    },
+    "Location" : {
+
+    },
+    "Memories" : {
+
+    },
+    "Milestone" : {
+
+    },
+    "Milestone · Days that matter" : {
+
+    },
+    "Milestone Pro" : {
+
+    },
+    "Milestones" : {
+
+    },
+    "Min" : {
+
+    },
+    "Moment recorded at %@" : {
+
+    },
+    "More" : {
+
+    },
+    "More options" : {
+
+    },
+    "New Event" : {
+
+    },
+    "Next" : {
+
+    },
+    "Next milestone · Day %@" : {
+
+    },
+    "Next up · %@" : {
+
+    },
+    "Next up: %@" : {
+
+    },
+    "Next year" : {
+
+    },
+    "No days on the way. Add one with +." : {
+
+    },
+    "Note" : {
+
+    },
+    "Once" : {
+
+    },
+    "One more sleep" : {
+
+    },
+    "One purchase. Yours forever." : {
+
+    },
+    "One screen. Done." : {
+
+    },
+    "One-time purchase · Family Sharing" : {
+
+    },
+    "Open Event" : {
+
+    },
+    "Open Milestone to count down %@ live on your Lock Screen." : {
+
+    },
+    "Paper" : {
+
+    },
+    "Passed" : {
+
+    },
+    "Photo" : {
+
+    },
+    "Photo covers" : {
+
+    },
+    "Photos and notes you add will collect here, one day at a time." : {
+
+    },
+    "Pick a day to count" : {
+
+    },
+    "Pin" : {
+
+    },
+    "Pinned" : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Pro" : {
+
+    },
+    "PRO" : {
+
+    },
+    "Reached" : {
+
+    },
+    "Record a Moment" : {
+
+    },
+    "Recorded in %@." : {
+
+    },
+    "Reminders are off. Turn them on so you never miss the day." : {
+
+    },
+    "Remove" : {
+
+    },
+    "Repeat" : {
+
+    },
+    "Replace Photo" : {
+
+    },
+    "Restore Purchase" : {
+
+    },
+    "Save Changes" : {
+
+    },
+    "Save Memory" : {
+
+    },
+    "Save this moment" : {
+
+    },
+    "Sec" : {
+
+    },
+    "Share" : {
+
+    },
+    "Share Card" : {
+
+    },
+    "Since" : {
+
+    },
+    "Since %@" : {
+
+    },
+    "Started on" : {
+
+    },
+    "Tells you how far away a day is." : {
+
+    },
+    "Terms" : {
+
+    },
+    "That event no longer exists." : {
+
+    },
+    "That's the only day on the way. Add another with +." : {
+
+    },
+    "The App Store is unavailable right now." : {
+
+    },
+    "The day has passed" : {
+
+    },
+    "The final %lld hours" : {
+
+    },
+    "The purchase couldn't be verified." : {
+
+    },
+    "This weekend" : {
+
+    },
+    "Time left today" : {
+
+    },
+    "Time so far today" : {
+
+    },
+    "Title" : {
+
+    },
+    "Today" : {
+
+    },
+    "Today is the day" : {
+
+    },
+    "Tomorrow" : {
+
+    },
+    "Trip" : {
+
+    },
+    "Turn into “Since”" : {
+
+    },
+    "Turn it into a “Since” memory" : {
+
+    },
+    "Unlimited events" : {
+
+    },
+    "Unlock Pro" : {
+
+    },
+    "Unpin" : {
+
+    },
+    "Upcoming" : {
+
+    },
+    "Wedding" : {
+
+    },
+    "What happened today?" : {
+
+    },
+    "Which day?" : {
+
+    },
+    "Why this day matters" : {
+
+    }
+  },
+  "version" : "1.0"
+}

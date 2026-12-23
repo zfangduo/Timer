@@ -1,0 +1,175 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ · milestone today" : {
+
+    },
+    "%@ · since %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · since %2$@"
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ %@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@ · %3$@"
+          }
+        }
+      }
+    },
+    "%@ left today" : {
+
+    },
+    "%@ today" : {
+
+    },
+    "0:00:00" : {
+
+    },
+    "A gold badge for Day 100, 200, 365 and beyond." : {
+
+    },
+    "Add an event in Milestone first." : {
+
+    },
+    "Add your first day" : {
+
+    },
+    "Adds a timestamped memory to a day that matters." : {
+
+    },
+    "All Days" : {
+
+    },
+    "Choose which day this widget counts." : {
+
+    },
+    "Countdown" : {
+
+    },
+    "D-" : {
+
+    },
+    "D-Day" : {
+
+    },
+    "D-Day tomorrow" : {
+
+    },
+    "D+" : {
+
+    },
+    "D+ %@" : {
+
+    },
+    "Day" : {
+
+    },
+    "days" : {
+
+    },
+    "Event" : {
+
+    },
+    "LIVE · D-DAY" : {
+
+    },
+    "LIVE · FINAL %lldH" : {
+
+    },
+    "Lock Screen Ring" : {
+
+    },
+    "Milestone" : {
+
+    },
+    "Milestone Badge" : {
+
+    },
+    "Milestone Pro" : {
+
+    },
+    "Moment" : {
+
+    },
+    "New Countdown" : {
+
+    },
+    "Next up" : {
+
+    },
+    "One day, counted to the second." : {
+
+    },
+    "Open Milestone" : {
+
+    },
+    "Record a Moment" : {
+
+    },
+    "Recorded in %@." : {
+
+    },
+    "Save this moment to a day that matters." : {
+
+    },
+    "See the days left every time you wake your phone." : {
+
+    },
+    "Select Event" : {
+
+    },
+    "Start counting toward a new day." : {
+
+    },
+    "The next day up close, and the rest at a glance." : {
+
+    },
+    "Today" : {
+
+    },
+    "Today is the day" : {
+
+    },
+    "Unlock Lock Screen widgets with Pro" : {
+
+    },
+    "Unlock with Pro" : {
+
+    },
+    "Up Next" : {
+
+    },
+    "Your next two days, side by side." : {
+
+    }
+  },
+  "version" : "1.0"
+}
